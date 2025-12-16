@@ -1,0 +1,5 @@
+{
+  "name": "PlateGuard",
+  "description": "A secure vehicle access control system with manual entry.",
+  "requestFramePermissions": []
+}
